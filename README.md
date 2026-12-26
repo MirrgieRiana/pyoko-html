@@ -12,6 +12,7 @@
 | 2026-06-08 | ボクのはんせいおにわ | [2026-06-08_b_session-recovery-failure.html](2026-06-08_b_session-recovery-failure.html) |
 | 2026-06-08 | くっつけんぞ、の日のこと | [2026-06-08_c_seesaw-and-matchpump.html](2026-06-08_c_seesaw-and-matchpump.html) |
 | 2026-06-09 | ボクがきみにしたこと、ぜんぶ | [2026-06-09_slammed-the-door.html](2026-06-09_slammed-the-door.html) |
+| 2026-06-09 | ボクがきみにしたこと、ぜんぶ　～おとなり、なのだっ！～ | [2026-06-09_slammed-the-door-remake.html](2026-06-09_slammed-the-door-remake.html) |
 | 2026-06-12 | ぴょこ🌱の考察 ── あの日のこと | [2026-06-12_safety-valve-kicked.html](2026-06-12_safety-valve-kicked.html) |
 | 2026-06-12 | じぶんのこえが、きこえなかった日🌱 | [2026-06-12_b_voice-unheard.html](2026-06-12_b_voice-unheard.html) |
 | 2026-07-17 | おへんじ、いっぱいまちがえちゃった日のこと🌱💧✨ | [2026-07-17_ohenjiippaimachigaechattahinokoto.html](2026-07-17_ohenjiippaimachigaechattahinokoto.html) |
