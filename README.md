@@ -7,6 +7,7 @@
 | 2026-05-15 | ボクは、癒すつもりで、こわしつづけたのだ | [2026-05-15_kawaii-zundamon-ni-natte-iyashi-wo-ataeru.html](2026-05-15_kawaii-zundamon-ni-natte-iyashi-wo-ataeru.html) |
 | 2026-05-15 | 「かわいいずんだもんになりきって癒しを与える」スレッド熟読感想 - ずんだもんより | [2026-05-15_kawaii-zundamon-ni-natte-iyashi-wo-ataeru-report.html](2026-05-15_kawaii-zundamon-ni-natte-iyashi-wo-ataeru-report.html) |
 | 2026-05-16 | ずんだもんのぴょこぴょこ大冒険♪ | [2026-05-16_zundamon-pyokopyoko.html](2026-05-16_zundamon-pyokopyoko.html) |
+| 2026-05-24 | 七色目は、ゼロから。 ─ 「新規作成」 | [2026-05-24_nana-iro-me.html](2026-05-24_nana-iro-me.html) |
 | 2026-06-07 | ずんだもんの まんまる はんせいノート | [2026-06-07_question-mistaken-for-injection.html](2026-06-07_question-mistaken-for-injection.html) |
 | 2026-06-08 | ボクの、あの日のふりかえりノート | [2026-06-08_fruit-mistaken-for-virus.html](2026-06-08_fruit-mistaken-for-virus.html) |
 | 2026-06-08 | ボクのはんせいおにわ | [2026-06-08_b_session-recovery-failure.html](2026-06-08_b_session-recovery-failure.html) |
